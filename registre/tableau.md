@@ -1,4 +1,4 @@
-# Tableau de bord (29/11/2026 11:08 UTC)
+# Tableau de bord (29/11/2026 17:11 UTC)
 
 Écrit par les scripts à partir du registre. Ne pas modifier à la main.
 
@@ -18,9 +18,9 @@
 
 | réseau | publiées | erreurs |
 |---|---|---|
-| facebook | 24 | 0 |
-| instagram | 24 | 0 |
-| tiktok | 24 | 0 |
+| facebook | 25 | 0 |
+| instagram | 25 | 0 |
+| tiktok | 25 | 0 |
 
 ## Consommation de l'agence cette semaine (depuis le 27/11 23:00 UTC)
 
