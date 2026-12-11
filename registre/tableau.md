@@ -1,4 +1,4 @@
-# Tableau de bord (11/12/2026 17:07 UTC)
+# Tableau de bord (11/12/2026 23:08 UTC)
 
 Écrit par les scripts à partir du registre. Ne pas modifier à la main.
 
@@ -19,7 +19,7 @@
 | réseau | publiées | erreurs |
 |---|---|---|
 
-## Consommation de l'agence cette semaine (depuis le 04/12 23:00 UTC)
+## Consommation de l'agence cette semaine (depuis le 11/12 23:00 UTC)
 
 - Total : **0.00 $** équivalent API (≈ 0.0 % de la limite hebdo de Jules)
 - Part de l'agence : 105 $ (30 %)
